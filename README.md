@@ -38,7 +38,8 @@ class Experience {
 }
 ```
 
-I'm currently working on a private project with my `$otherStack` for visualizing data with D3.js. The favorite part of this stack is that it is kind of stateless through ExpressJS session handling with Redis. With this it could easily be deployed to Amazon AWS with full automatic scalability.
+I'm currently working on a C++ package manager written in Rust. You can check progress on the [official website](https://depbolt.dev).
+This will be used as a base for learning C++ over time.
 
 Usually I deploy my private projects on a LAMP or Dokku environment, depending on the stack and technologies I'm using.
 
@@ -46,7 +47,7 @@ Usually I deploy my private projects on a LAMP or Dokku environment, depending o
 
 * I have a blog (in german): [Next Direction](https://next-direction.de)
 * I host my own mailserver using [Mailcow](https://mailcow.email/)
-* I made my own little version of StackOverflow using Directus CMS and Nuxt: [CC - NextDirection](https://cc.next-direction.de)
+* I made my own little version of StackOverflow using Directus CMS and Nuxt
 * I love learning and reading about new things every day through online courses, videos or simply project documentations
 
 #### Who doesn't love badges
